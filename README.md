@@ -19,9 +19,7 @@ Construo tanto APIs backend robustas (Spring Boot, Clean Architecture, testes au
 
 ## Projetos em destaque
 
-**[SecurePolicy Platform](https://github.com/cafpaiva/securepolicy-platform)** - plataforma full stack de seguros: Java 11 + Spring Boot, React, Angular micro-frontend, com CI, CodeQL e documentacao de engenharia (roadmap, sprints, GitFlow).
 
-**Fiscal Ease** - SaaS de gestao fiscal para empresas brasileiras: React + TanStack Start, Supabase, extracao de documentos fiscais via IA (visao computacional) e assinaturas via Paddle. *(projeto privado - codigo disponivel sob solicitacao)*
 
 **[customer-service](https://github.com/cafpaiva/customer-service)** - referencia de Clean Architecture (Robert C. Martin) em Spring Boot: os quatro circulos como pacotes de topo, Interactors sem dependencia de framework, testes given-when-then.
 
